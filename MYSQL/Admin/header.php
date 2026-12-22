@@ -6,9 +6,9 @@
     // Đếm số lượt liên hệ về shop
     $sqlContacts = "SELECT COUNT(*) AS newContacts FROM contacts WHERE status = 0";
     $resultContacts = mysqli_query($conn,$sqlContacts);
-    $countcontacts = 0;
+    $countContacts = 0;
 
-    if ($countContacts) 
+    if ($resultContacts) 
     {
         $rows = mysqli_num_rows($resultContacts);
         if ($rows == 0)
